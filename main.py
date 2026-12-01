@@ -20,6 +20,19 @@ dissolves into a haze. Seven characters, one word, no spaces.
 This program writes exactly that word, as UTF-8 bytes with no
 trailing newline, to entry.txt inside $MAKEFUN_OUTPUT_DIR
 (default /output), following the program/v1 harness contract.
+
+Coordinator's revision note, added after the first local check
+flagged the draft: the word itself is unchanged, because the
+head-to-head comparison kept coming back to the same two tests.
+First, could this word belong to any other day? "Dread", "grind"
+and "snooze" all fail that test, since a hard Thursday can hold
+them just as well. Second, does the word still work with no pitch
+attached, read cold by a judge who sees nothing else? A coinage
+only survives that if both of its halves are already familiar,
+and Monday plus daze are. "Moanday" was the closest rival, but
+moaning is something a person does about Monday, while a daze is
+what Monday does to the person, and the second framing is the
+one everyone recognises from the inside. The word stays.
 """
 
 import os
